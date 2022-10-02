@@ -1,0 +1,17 @@
+Welcome to the FX-602P wiki!
+
+{|
+|+ FX-602P Bundle
+|-
+| Source      || https://github.com/krischik/vim-fx602p
+|-
+| Wiki        || https://github.com/krischik/vim-fx602p/wiki
+|-
+| Releases    || https://github.com/krischik/vim-fx602p/releases 
+|-
+| Issues      || https://github.com/krischik/vim-fx602p/issues 
+|-
+| Discussions || https://github.com/krischik/vim-fx602p/discussions 
+|}
+
+==Comments==
