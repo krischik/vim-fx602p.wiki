@@ -14,4 +14,4 @@ Welcome to the FX-602P wiki!
 | Discussions || https://github.com/krischik/vim-fx602p/discussions 
 |}
 
-==Comments==
+== Comments ==
