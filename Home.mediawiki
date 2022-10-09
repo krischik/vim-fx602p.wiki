@@ -1,3 +1,5 @@
+![vim-fx602p](https://user-images.githubusercontent.com/685853/194768308-233aae34-8dfe-48f1-bd04-424a0b42e8db.png)
+
 = FX-602P Bundle =
 
 This is a mirror of http://www.vim.org/scripts/script.php?script_id=6031
